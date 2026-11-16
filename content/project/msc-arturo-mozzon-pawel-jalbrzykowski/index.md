@@ -1,19 +1,18 @@
 ---
 # Documentation: https://wowchemy.com/docs/managing-content/
 
-title: "Design of an ergonomic nomadic code review environment"
+title: "Design of an Ergonomic Mobile Code Review Environment"
 summary: ""
 authors: 
  - arturo-mozzon
  - pawel-jalbrzykowski
 tags: 
   - Msc Thesis
-  - Ongoing
+  - Finished
   - DevEx
-  - Static Analysis
   - Code Review
 categories: []
-date: 2024-09-29T12:08:19+02:00
+date: 2025-09-29T12:08:19+02:00
 
 # Optional external URL for project (replaces project detail page).
 external_link: ""
@@ -22,7 +21,7 @@ external_link: ""
 # To use, add an image named `featured.jpg/png` to your page's folder.
 # Focal points: Smart, Center, TopLeft, Top, TopRight, Left, Right, BottomLeft, Bottom, BottomRight.
 image:
-  caption: ""
+  caption: "List of pull requests to review: each card displays the size of the change and static analysis counts, and PRs with critical findings are explicitly flagged."
   focal_point: ""
   preview_only: false
 
@@ -35,7 +34,7 @@ image:
 #   icon: twitter
 
 url_code: ""
-url_pdf: ""
+url_pdf: "https://researchportal.unamur.be/en/studentTheses/blade-runner/"
 url_slides: ""
 url_video: ""
 
@@ -47,4 +46,4 @@ url_video: ""
 slides: ""
 ---
 
-While the workstation (with screen, keyboard and mouse as peripherals) has long been the most common installation for computer-intensive employees, the arrival of powerful, versatile tablets and telephones in recent years has overturned this work organization in many professions. Software development, on the other hand, remains very attached to this type of installation. The aim of this thesis is therefore to explore the extent to which recent advances in software engineering (dockerization, static code analysis, etc.) could enable the development of a nomadic code review environment as efficient as the traditional model.
+Code review is a key practice in modern software development, yet it remains largely confined to desktop workstations. This thesis focuses on designing a code review environment suited to mobile devices (smartphones and tablets) where reading and navigating source code is particularly challenging. We first survey the state of the art in static code analysis tools (SonarQube, CodeScene), software visualization techniques (CodeCity, Sankey diagrams, dependency graphs), and mobile ergonomics. Based on these findings, we propose several code visualization methods tailored for small screens and implement them in a mobile application prototype called Blade Runner, which interfaces with the GitHub API. The proposed methods are evaluated with users to assess their relevance for mobile code review.

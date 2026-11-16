@@ -30,9 +30,9 @@ interests:
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "#contact" for contact widget.
 social:
-# - icon: linkedin
-#   icon_pack: fab
-#   link: 'https://www.linkedin.com/in/206a4b217/'
+  - icon: linkedin
+    icon_pack: fab
+    link: 'https://www.linkedin.com/in/dzenetan-aliti-a95498413/'
 # - icon: github
 #   icon_pack: fab
 #   link: https://github.com/USERNAME
@@ -51,6 +51,6 @@ highlight_name: false
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.
 user_groups:
-- MSc Students
-#- Alumni
+#- MSc Students
+- Alumni
 ---

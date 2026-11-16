@@ -30,10 +30,10 @@ interests:
 # For available icons, see: https://wowchemy.com/docs/page-builder/#icons
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the
 #   form "mailto:your-email@example.com" or "#contact" for contact widget.
-# social:
-#   - icon: linkedin
-#     icon_pack: fab
-#     link: 'https://www.linkedin.com/in/cedric-nfonou-b034782ba/'
+social:
+  - icon: linkedin
+    icon_pack: fab
+    link: 'https://www.linkedin.com/in/fran%C3%A7ois-bechet-b66034372/'
 # - icon: github
 #   icon_pack: fab
 #   link: https://github.com/USERNAME

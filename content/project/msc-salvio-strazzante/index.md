@@ -35,7 +35,7 @@ image:
 #   icon: twitter
 
 url_code: ""
-url_pdf: ""
+url_pdf: "https://researchportal.unamur.be/en/studentTheses/a-hybrid-integration-testing-approach-for-odoo/"
 url_slides: ""
 url_video: ""
 

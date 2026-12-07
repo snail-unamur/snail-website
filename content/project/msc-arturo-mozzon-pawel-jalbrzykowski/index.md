@@ -47,3 +47,5 @@ slides: ""
 ---
 
 Code review is a key practice in modern software development, yet it remains largely confined to desktop workstations. This thesis focuses on designing a code review environment suited to mobile devices (smartphones and tablets) where reading and navigating source code is particularly challenging. We first survey the state of the art in static code analysis tools (SonarQube, CodeScene), software visualization techniques (CodeCity, Sankey diagrams, dependency graphs), and mobile ergonomics. Based on these findings, we propose several code visualization methods tailored for small screens and implement them in a mobile application prototype called Blade Runner, which interfaces with the GitHub API. The proposed methods are evaluated with users to assess their relevance for mobile code review.
+
+{{< linkedinupdate "urn:li:activity:7499008454414651392" >}}

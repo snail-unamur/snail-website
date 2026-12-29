@@ -2,8 +2,6 @@
 
 [![Netlify Status](https://api.netlify.com/api/v1/badges/f3d3682d-9ae5-4efa-85d7-2c9943bca46f/deploy-status)](https://app.netlify.com/sites/snail-unamur/deploys)
 
-{{</* toc */>}}
-
 ## Adding elements to the SNAIL Website
 
 ### Team members

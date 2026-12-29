@@ -30,7 +30,7 @@ sections:
           filters:
             brightness: 1.0
           size: 256px
-          position: top
+          position: top center
           parallax: false
   - block: collection
     id: featuredposts

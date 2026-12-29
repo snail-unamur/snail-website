@@ -20,8 +20,7 @@ authors:
     - Eray Tuzun
     - Gianisa Adisaputri
 publication_types: ["paper-conference"]
-publication:
-  name: "*2026 IEEE/ACM International Conference on Software Engineering (ICSE)*"
+publication: "*2026 IEEE/ACM International Conference on Software Engineering (ICSE)*"
 hugoblox:
   ids:
     doi: "10.1145/3744916.3773124"

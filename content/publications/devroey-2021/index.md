@@ -33,8 +33,7 @@ image:
 projects: []
 publishDate: '2021-07-12T06:34:59.633930Z'
 publication_types: ["paper-conference"]
-publication:
-  name: "*Proceedings of the 3rd International Workshop on Education through Advanced Software Engineering and Artificial Intelligence (EASEAI '21)*"
+publication: "*Proceedings of the 3rd International Workshop on Education through Advanced Software Engineering and Artificial Intelligence (EASEAI '21)*"
 hugoblox:
   ids:
     doi: 10.1145/3472673.3473959

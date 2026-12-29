@@ -72,8 +72,7 @@ abstract: Researchers and practitioners have designed and implemented various
   that is flexible enough to enable the integration of additional unit test generation
   tools, which is practical for developers and allows researchers to experiment with
   new and advanced unit testing tools and approaches.
-publication:
-  name: '*Software Testing, Verification and Reliability*'
+publication: '*Software Testing, Verification and Reliability*'
 hugoblox:
   ids:
     doi: https://doi.org/10.1002/stvr.1838

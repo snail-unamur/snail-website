@@ -6,24 +6,11 @@ type: landing
 sections:
   - block: hero
     id: intro
-    design:
-      layout: 'split-right'
-      size: none
-      #css_style: 'margin-top: -4rem; margin-bottom: -4rem'
-      spacing:
-        padding: ['0', '0', '0', '0']
     content:
-      eyebrow: Producing good software is hard!
-      # announcement:
-      #     badge:
-      #       text: NEW
-      #       color: primary
-      #     text: Hugo Blox v3 is here.
-      #     link:
-      #       text: Read more
-      #       url: /blog/v3$
-      title: "Welcome to the [SNAIL Team] website"
-      text: "The Software Normalization Assessment and Improvement Lab aims to study how to make software development easier for students, practitioners and researchers all over the globe and from all walks of life."
+      title: "Welcome to the SNAIL Team website"
+      text: | 
+            *Producing good software is hard!*<br/>
+            The Software Normalization Assessment and Improvement Lab aims to study how to make software development easier for students, practitioners and researchers all over the globe and from all walks of life."
       primary_action:
         url: '/about'
         text: About our Lab
@@ -32,9 +19,19 @@ sections:
         text: Meet the team
         url: '/about/#team'
         icon: 'user-group-solid'
-      media:
-        type: 'image'
-        src: 'logo-snail.png'
+    design:
+      spacing:
+        padding: ['0', '0', '0', '0']
+        margin: [0, 0, 0, 0]
+      background:
+        image:
+          # Add your image background to `assets/media/`.
+          filename: logo-snail.png
+          filters:
+            brightness: 1.0
+          size: 256px
+          position: top
+          parallax: false
   - block: collection
     id: featuredposts
     content:

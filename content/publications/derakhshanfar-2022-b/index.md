@@ -58,8 +58,7 @@ abstract: Search-Based approaches have been used in the literature to automate t
   (3) Cling can detect integration faults coming from wrong assumptions about the
   usage of the callee class (25 for our subject systems) that remain undetected when
   using automatically generated random and unit-level test suites.
-publication:
-  name: '*IEEE Transactions on Software Engineering*'
+publication: '*IEEE Transactions on Software Engineering*'
 hugoblox:
   ids:
     doi: 10.1109/TSE.2022.3209625

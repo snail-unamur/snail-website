@@ -49,8 +49,7 @@ abstract: 'Mapping behaviours to the features they relate to is a prerequisite f
   (i) may not scale to large VIS because of combinatorial explosion and (ii) makes
   the internal ML representation hard to understand. In this short paper, we discuss
   the design of a novel approach: feature-based mapping learning.'
-publication:
-  name: '*Proceedings of the 18th International Working Conference on Variability
+publication: '*Proceedings of the 18th International Working Conference on Variability
   Modelling of Software-Intensive Systems (VaMoS 2024)*'
 hugoblox:
   ids:

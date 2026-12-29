@@ -41,8 +41,7 @@ projects: []
 publishDate: '2026-03-21T08:22:29.416754Z'
 publication_types: ["report"]
 abstract: "Le développement logiciel est un domaine en constante évolution, porté par des innovations technologiques et des pratiques professionnelles qui évoluent rapidement. Dans ce contexte, comprendre l’état actuel des pratiques de qualité et de test logiciel est essentiel, tant pour les entreprises que pour les institutions académiques. C’est dans cette optique que nous avons mené une enquête auprès des acteurs du développement logiciel en Fédération Wallonie-Bruxelles."
-publication:
-  name: ""
+publication: ""
 ---
 
 Cette initiative est née d’une collaboration entre des membres de la SNAIL team et les étudiants du master en software engineering, dans le cadre du cours « Test et Qualité logicielle ». L’objectif était double : dresser un état des lieux des pratiques en vigueur et renforcer le lien entre la formation académique et les réalités industrielles. Pour ce faire, nous avons conçu un questionnaire inspiré des grands rapports internationaux (JetBrains Developer Ecosystem, State of DevOps, GitHub Octoverse) et adapté aux spécificités locales.

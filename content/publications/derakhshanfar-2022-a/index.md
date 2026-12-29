@@ -55,8 +55,7 @@ abstract: Search-Based techniques have been widely used for white-box test gener
   to reproduce 43.5% and 45.1% of the crashes using STDistance and WeightedSum, respectively.
   For these crashes, BBC reduces the consumed time by 71.7% (for STDistance) and 68.7%
   (for WeightedSum) on average.
-publication:
-  name: '*Empirical Software Engineering*'
+publication: '*Empirical Software Engineering*'
 hugoblox:
   ids:
     doi: 10.1007/s10664-022-10155-0

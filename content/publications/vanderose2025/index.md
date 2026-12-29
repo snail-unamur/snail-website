@@ -34,6 +34,5 @@ projects: []
 publishDate: '2025-12-01T08:22:29.416754Z'
 publication_types: ["book"]
 abstract: "Terminator pour parler d’IA ? Wall-E pour parler de la dépendance technologique ? The Truman Show pour évoquer les réseaux sociaux ? Anthony Simonofski et Benoît Vanderose proposent un voyage à la croisée du numérique et de l’imaginaire cinématographique. Ce livre s’adresse à celles et ceux qui veulent comprendre le numérique par une porte d’entrée accessible, aux cinéphiles souhaitant (re)découvrir des oeuvres cultes et aux enseignants désireux d’exploiter la fiction en classe."
-publication:
-  name: "*L'Académie en poche, vol. 181*"
+publication: "*L'Académie en poche, vol. 181*"
 ---

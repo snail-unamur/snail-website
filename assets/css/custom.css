@@ -1,0 +1,7 @@
+.hero-logo img {
+  display: block;
+  margin: 0 auto;
+  width: 256px;        /* ~le double pour un logo horizontal */
+  height: auto;
+  max-width: 40vw;    /* évite qu'il soit énorme sur mobile */
+}

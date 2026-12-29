@@ -22,8 +22,7 @@ publishDate: 2026-08-15T00:00:01+02:00
 publication_types: ["paper-conference"]
 
 # Publication name and optional abbreviated publication name.
-publication:
-  name: "*Proceedings of the IEEE 42nd International Conference on Software Maintenance and Evolution (ICSME 2026)*"
+publication: "*Proceedings of the IEEE 42nd International Conference on Software Maintenance and Evolution (ICSME 2026)*"
 publication_short: ""
 
 abstract: "In software engineering, documenting is a time-consuming and error-prone task. This is no exception for REST APIs, which are widely used for client-server communications on the web. The OpenAPI Specification (OAS) is an industry standard to document such APIs, and various tools have been developed to assist OAS generation. However, such approaches require advanced inputs such as source code, request samples, or HTML documentation, which are not always available. To address this problem, we present RESTSpecIT, a tool that automatically generates REST API specifications in the OAS format. Our tool takes an API name and endpoint as input and infers relevant documentation. This is done by generating and mutating HTTP requests using LLMs (serving as a vocabulary of API terms) and verifying their validity based on the server responses obtained. Our evaluation demonstrates that RESTSpecIT is effective (94% of routes and 93% of query parameters found on average), efficient (in terms of API requests, execution time, and LLM tokens), and capable of discovering undocumented routes and query parameters."

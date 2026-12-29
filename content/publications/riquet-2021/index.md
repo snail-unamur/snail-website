@@ -35,8 +35,7 @@ projects:
 - phd-nicolas-riquet
 publishDate: '2021-12-03'
 publication_types: ["paper-conference"]
-publication:
-  name: "*20th Belgium-Netherlands Software Evolution Workshop, BENEVOL '21*"
+publication: "*20th Belgium-Netherlands Software Evolution Workshop, BENEVOL '21*"
 hugoblox:
   ids:
     doi: 

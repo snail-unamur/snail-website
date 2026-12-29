@@ -1,0 +1,29 @@
+# Author profile migrated from content/authors/victor-santele/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: victor-santele
+is_owner: false
+name:
+  display: Victor Santelé
+  given: Victor
+  family: Santelé
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/victor-santele/
+    label: LinkedIn
+  - icon: brands/github
+    url: https://github.com/vsantele
+    label: GitHub
+interests:
+  - Large Language Model
+  - University Industry Collaboration
+  - Test Case Generation
+  - Artificial Intelligence
+user_groups:
+  - Alumni
+graduation_year: 2025

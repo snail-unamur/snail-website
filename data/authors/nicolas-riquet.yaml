@@ -1,0 +1,43 @@
+# Author profile migrated from content/authors/nicolas-riquet/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: nicolas-riquet
+is_owner: false
+name:
+  display: Nicolas Riquet
+  given: Nicolas
+  family: Riquet
+status:
+role: PhD Student
+bio: I am the head of Software Engineering Productivity at Le Forem, a public service for employment and
+  vocational training in Wallonia, Belgium, where I lead a team of 21 employees and consultants. My research
+  goal is to develop a holistic approach to socio-technical debt by designing a framework for helping
+  developers and managers to address software debt and prioritize mitigating actions.
+affiliations:
+  - name: Le Forem
+    url: https://www.leforem.be/
+links:
+  - icon: hero/globe-alt
+    url: https://nicolasriquet.github.io/
+    label: Website
+  - icon: at-symbol
+    url: mailto:nicolas.riquet@forem.be
+    label: E-mail
+  - icon: brands/x
+    url: https://twitter.com/NicolasRiquet
+    label: X
+  - icon: brands/github
+    url: https://github.com/nicolasriquet
+    label: GitHub
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=WWzqLZ8AAAAJ&hl=fr&oi=ao
+    label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0003-1864-0121
+    label: ORCID
+interests:
+  - Socio-Technical Debt
+  - Software Maintenance
+user_groups:
+  - PhD Students

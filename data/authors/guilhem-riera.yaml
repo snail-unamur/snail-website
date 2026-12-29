@@ -1,0 +1,26 @@
+# Author profile migrated from content/authors/guilhem-riera/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: guilhem-riera
+is_owner: false
+name:
+  display: Guilhem Riera
+  given: Guilhem
+  family: Riera
+status:
+role: Intern
+affiliations:
+  - name: ENSTA Paris
+    url: https://www.ensta-paris.fr
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/guilhem-riera-162523266/
+    label: LinkedIn
+interests:
+  - Cybersecurity
+  - Software Testing
+  - Fuzzing
+user_groups:
+  - Alumni
+graduation_year: 2025

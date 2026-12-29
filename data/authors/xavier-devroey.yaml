@@ -1,0 +1,43 @@
+# Author profile migrated from content/authors/xavier-devroey/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: xavier-devroey
+is_owner: true
+name:
+  display: Xavier Devroey
+  given: Xavier
+  family: Devroey
+  pronouns: he/him
+status:
+  icon: "🏳️‍🌈"
+role: Professor of Software Engineering
+bio: My research goal is to take testing out of the critical path — to understand where automation can genuinely decide what to test, generate, select and prioritize, and where it still needs a human in the loop. My main research interests include search-based and model-based test generation, fuzzing, mutation testing, variability-intensive systems, the energy footprint of software, and the use of large language models in test automation.
+affiliations:
+  - name: University of Namur
+    url: https://unamur.be
+links:
+  - icon: hero/globe-alt
+    url: https://xdevroey.be
+    label: Website
+  - icon: at-symbol
+    url: mailto:xavier.devroey@unamur.be
+    label: E-mail
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/xdevroey/
+    label: LinkedIn
+  - icon: brands/github
+    url: https://github.com/xdevroey
+    label: GitHub
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=GTaILJgAAAAJ
+    label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0002-0831-7606
+    label: ORCID
+interests:
+  - Software Testing
+  - Software Product Lines
+  - Automated Software Engineering
+user_groups:
+  - Faculty

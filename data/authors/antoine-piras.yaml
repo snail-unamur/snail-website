@@ -1,0 +1,21 @@
+# Author profile migrated from content/authors/antoine-piras/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: antoine-piras
+is_owner: false
+name:
+  display: Antoine Piras
+  given: Antoine
+  family: Piras
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Software Testing
+  - Education
+  - ChatGPT
+user_groups:
+  - Alumni
+graduation_year: 2024

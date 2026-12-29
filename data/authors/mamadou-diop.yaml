@@ -1,0 +1,19 @@
+# Author profile migrated from content/authors/mamadou-diop/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: mamadou-diop
+is_owner: false
+name:
+  display: Mamadou Diop
+  given: Mamadou
+  family: Diop
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Socio-Technical Debt
+user_groups:
+  - Alumni
+graduation_year: 2025

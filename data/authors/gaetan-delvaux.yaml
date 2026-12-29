@@ -1,0 +1,23 @@
+# Author profile migrated from content/authors/gaetan-delvaux/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: gaetan-delvaux
+is_owner: false
+name:
+  display: Gaetan Delvaux
+  given: Gaetan
+  family: Delvaux
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/delvaux-gaëtan-30988b82
+    label: LinkedIn
+interests:
+  - Test Flakyness
+user_groups:
+  - Alumni
+graduation_year: 2023

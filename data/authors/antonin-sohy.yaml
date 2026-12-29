@@ -1,0 +1,21 @@
+# Author profile migrated from content/authors/antonin-sohy/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: antonin-sohy
+is_owner: false
+name:
+  display: Antonin Sohy
+  given: Antonin
+  family: Sohy
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - DevEx
+  - Debugging
+  - Software Quality
+user_groups:
+  - Alumni
+graduation_year: 2025

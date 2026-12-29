@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/youssef-fiher/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: youssef-fiher
+is_owner: false
+name:
+  display: Youssef Fiher
+  given: Youssef
+  family: Fiher
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/youssef-fiher-a21105302/
+    label: LinkedIn
+interests:
+  - Software Testing
+  - University Industry Collaboration
+user_groups:
+  - Alumni
+graduation_year: 2026

@@ -1,0 +1,19 @@
+# Author profile migrated from content/authors/simon-polet/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: simon-polet
+is_owner: false
+name:
+  display: Simon Polet
+  given: Simon
+  family: Polet
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Source Code
+user_groups:
+  - Alumni
+graduation_year: 2024

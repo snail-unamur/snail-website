@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/ayhan-demirci/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: ayhan-demirci
+is_owner: false
+name:
+  display: Ayhan Demirci
+  given: Ayhan
+  family: Demirci
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/ayhan-demirci-90b392144/
+    label: LinkedIn
+interests:
+  - Machine Learning
+  - Software Testing
+user_groups:
+  - Alumni
+graduation_year: 2026

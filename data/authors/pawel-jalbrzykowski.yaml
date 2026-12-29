@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/pawel-jalbrzykowski/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: pawel-jalbrzykowski
+is_owner: false
+name:
+  display: Pawel Jalbrzykowski
+  given: Pawel
+  family: Jalbrzykowski
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/pawel-jalbrzykowski-745ba421b/
+    label: LinkedIn
+interests:
+  - DevEx
+  - Code Review
+user_groups:
+  - Alumni
+graduation_year: 2026

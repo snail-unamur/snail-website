@@ -1,0 +1,21 @@
+# Author profile migrated from content/authors/manon-galloy/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: manon-galloy
+is_owner: false
+name:
+  display: Manon Galloy
+  given: Manon
+  family: Galloy
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Behavior-Driven Development
+  - Large Language Model
+  - Artificial Intelligence
+user_groups:
+  - Alumni
+graduation_year: 2024

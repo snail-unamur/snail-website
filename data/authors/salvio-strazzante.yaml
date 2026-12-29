@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/salvio-strazzante/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: salvio-strazzante
+is_owner: false
+name:
+  display: Salvio Strazzante
+  given: Salvio
+  family: Strazzante
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/salvio-strazzante-006393326/
+    label: LinkedIn
+interests:
+  - Software Testing
+  - DevEx
+user_groups:
+  - Alumni
+graduation_year: 2025

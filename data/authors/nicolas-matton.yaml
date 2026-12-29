@@ -1,0 +1,36 @@
+# Author profile migrated from content/authors/nicolas-matton/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: nicolas-matton
+is_owner: false
+name:
+  display: Nicolas Matton
+  given: Nicolas
+  family: Matton
+status:
+role: PhD Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: hero/globe-alt
+    url: https://researchportal.unamur.be/fr/persons/nicolas-matton
+    label: Website
+  - icon: at-symbol
+    url: mailto:nicolas.matton@unamur.be
+    label: E-mail
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/nmatton/
+    label: LinkedIn
+  - icon: brands/github
+    url: https://github.com/nmatton
+    label: GitHub
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0002-8479-7250
+    label: ORCID
+interests:
+  - Software Development Methods
+  - Cognitive Bias
+user_groups:
+  - PhD Students
+graduation_year: 2027

@@ -1,0 +1,40 @@
+# Author profile migrated from content/authors/guillaume-nguyen/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: guillaume-nguyen
+is_owner: false
+name:
+  display: Guillaume Nguyen
+  given: Guillaume
+  family: Nguyen
+status:
+role: Postdoc
+affiliations:
+  - name: University of Namur
+links:
+  - icon: hero/globe-alt
+    url: https://researchportal.unamur.be/fr/persons/guillaume-nguyen
+    label: Website
+  - icon: at-symbol
+    url: mailto:guillaume.nguyen@unamur.be
+    label: E-mail
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/guillaume-nguyen-6275a2137/
+    label: LinkedIn
+  - icon: brands/github
+    url: https://github.com/sabredefable
+    label: GitHub
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=CDWkv24AAAAJ&hl=fr&oi=ao
+    label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0002-9724-6634
+    label: ORCID
+interests:
+  - Regulatory Compliance
+  - Conformity Assessment
+  - Cyber-Physical System
+user_groups:
+  - Postdocs
+graduation_year: 2026

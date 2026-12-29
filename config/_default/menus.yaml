@@ -1,44 +1,41 @@
 # Navigation Links
 #   To link a homepage widget, specify the URL as a hash `#` followed by the filename of the
-#     desired widget in your `content/home/` folder.
-#   The weight parameter defines the order that the links will appear in.
+  #     desired widget in your `content/home/` folder.
+  #   The weight parameter defines the order that the links will appear in.
 
 main:
-  - name: Research
-    url: research
+  - name: Home
+    url: '/'
+    weight: 1
+  - name: News
+    url: '/posts'
     weight: 10
+  - name: About
+    url: '/about'
+    weight: 20
+  - name: Team
+    url: '/about/#team'
+    weight: 25
+  - name: Research
+    url: '/research'
+    weight: 30
     identifier: research
   - name: Projects
     url: '/research/#projects'
-    weight: 20
+    weight: 32
     parent: research
   - name: Publications
     url: '/research/#publications'
-    weight: 30
+    weight: 34
     parent: research
   - name: Education
-    url: education
-    weight: 100
+    url: '/education'
+    weight: 40
     identifier: education
+  - name: Courses
+    url: '/courses'
+    weight: 42
+    parent: education
   - name: MSc Thesis
-    url: mscthesis
-    weight: 200
-  - name: News
-    url: '/news'
-    weight: 300
-  - name: About SNAIL
-    url: '/about'
-    weight: 400
-    identifier: about
-  - name: About
-    url: '/about'
-    weight: 410
-    parent: about
-  - name: Contact
-    url: '/about/#contact'
-    weight: 420
-    parent: about
-  - name: People
-    url: '/people'
-    weight: 430
-    parent: about
+    url: '/mscthesis'
+    weight: 50

@@ -1,0 +1,39 @@
+# Author profile migrated from content/authors/jerome-maquoi/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: jerome-maquoi
+is_owner: false
+name:
+  display: Jérôme Maquoi
+  given: Jérôme
+  family: Maquoi
+status:
+role: PhD Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: hero/globe-alt
+    url: https://jeromemaquoi.github.io
+    label: Website
+  - icon: at-symbol
+    url: mailto:jerome.maquoi@unamur.be
+    label: E-mail
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/jérôme-maquoi-6a6907194/
+    label: LinkedIn
+  - icon: brands/github
+    url: https://github.com/JeromeMaquoi
+    label: GitHub
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=_fufHUgAAAAJ&hl=fr&oi=ao
+    label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0009-0006-3576-0757
+    label: ORCID
+interests:
+  - Software Testing
+  - Sustainability
+  - Energy Consumption
+user_groups:
+  - PhD Students

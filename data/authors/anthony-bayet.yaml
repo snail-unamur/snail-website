@@ -1,0 +1,42 @@
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: anthony-bayet
+is_owner: false
+name:
+  display: Anthony Bayet
+  given: Anthony
+  family: Bayet
+  pronouns: he/him
+# status:
+#   icon:
+role: PhD Student
+bio: 
+affiliations:
+  - name: University of Namur
+    url: https://unamur.be
+links:
+  - icon: hero/globe-alt
+    url: https://researchportal.unamur.be/fr/persons/abayet/
+    label: Website
+  - icon: at-symbol
+    url: mailto:anthony.bayet@unamur.be
+    label: E-mail
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/anthony-bayet/
+    label: LinkedIn
+  - icon: brands/github
+    url: https://github.com/abayet
+    label: GitHub
+  # - icon: academicons/google-scholar
+  #   url: https://scholar.google.com/citations?user=GTaILJgAAAAJ
+  #   label: Google Scholar
+  # - icon: academicons/orcid
+  #   url: https://orcid.org/0000-0002-0831-7606
+  #   label: ORCID
+interests:
+  - Creative Coding
+  - DevEx
+  - Software Quality
+user_groups:
+  - PhD Students

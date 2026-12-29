@@ -1,0 +1,25 @@
+# Author profile migrated from content/authors/thibaut-berg/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: thibaut-berg
+is_owner: false
+name:
+  display: Thibaut Berg
+  given: Thibaut
+  family: Berg
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/thibautberg/
+    label: LinkedIn
+interests:
+  - Software Testing
+  - Education
+  - Gamification
+user_groups:
+  - Alumni
+graduation_year: 2025

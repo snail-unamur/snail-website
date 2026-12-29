@@ -1,0 +1,20 @@
+# Author profile migrated from content/authors/jeremie-dierickx/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: jeremie-dierickx
+is_owner: false
+name:
+  display: Jérémie Dierickx
+  given: Jérémie
+  family: Dierickx
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Cybersecurity
+  - Software Testing
+user_groups:
+  - Alumni
+graduation_year: 2023

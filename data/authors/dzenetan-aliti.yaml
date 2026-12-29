@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/dzenetan-aliti/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: dzenetan-aliti
+is_owner: false
+name:
+  display: Dzenetan Aliti
+  given: Dzenetan
+  family: Aliti
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/dzenetan-aliti-a95498413/
+    label: LinkedIn
+interests:
+  - Software Testing
+  - Education
+user_groups:
+  - Alumni
+graduation_year: 2026

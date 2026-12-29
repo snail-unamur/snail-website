@@ -1,0 +1,21 @@
+# Author profile migrated from content/authors/johan-rochet/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: johan-rochet
+is_owner: false
+name:
+  display: Johan Rochet
+  given: Johan
+  family: Rochet
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Source Code
+  - DevEx
+  - Mobile Development
+user_groups:
+  - Alumni
+graduation_year: 2024

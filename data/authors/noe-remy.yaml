@@ -1,0 +1,20 @@
+# Author profile migrated from content/authors/noe-remy/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: noe-remy
+is_owner: false
+name:
+  display: Noé Remy
+  given: Noé
+  family: Remy
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Socio-Technical Debt
+  - DevEx
+user_groups:
+  - Alumni
+graduation_year: 2026

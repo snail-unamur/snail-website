@@ -1,0 +1,19 @@
+# Author profile migrated from content/authors/ludovic-evrard/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: ludovic-evrard
+is_owner: false
+name:
+  display: Ludovic Evrard
+  given: Ludovic
+  family: Evrard
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Energy Consumption
+user_groups:
+  - Alumni
+graduation_year: 2024

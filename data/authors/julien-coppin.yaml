@@ -1,0 +1,19 @@
+# Author profile migrated from content/authors/julien-coppin/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: julien-coppin
+is_owner: false
+name:
+  display: Julien Coppin
+  given: Julien
+  family: Coppin
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Continuous Integration
+user_groups:
+  - Alumni
+graduation_year: 2024

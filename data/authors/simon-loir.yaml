@@ -1,0 +1,21 @@
+# Author profile migrated from content/authors/simon-loir/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: simon-loir
+is_owner: false
+name:
+  display: Simon Loir
+  given: Simon
+  family: Loir
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Source Code
+  - DevEx
+  - Mobile Development
+user_groups:
+  - Alumni
+graduation_year: 2024

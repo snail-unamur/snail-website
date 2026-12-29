@@ -1,0 +1,19 @@
+# Author profile migrated from content/authors/yawovi-titche/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: yawovi-titche
+is_owner: false
+name:
+  display: Yawovi Titche
+  given: Yawovi
+  family: Titche
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Software Testing
+  - Search-Based Software Testing
+user_groups:
+  - MSc Students

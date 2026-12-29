@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/kevin-schweitzer/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: kevin-schweitzer
+is_owner: false
+name:
+  display: Kévin Schweitzer
+  given: Kévin
+  family: Schweitzer
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/kevin-schweitzer-7498b035b/
+    label: LinkedIn
+interests:
+  - Artificial Intelligence
+  - Large Language Model
+  - DevEx
+user_groups:
+  - MSc Students

@@ -1,0 +1,33 @@
+# Author profile migrated from content/authors/julie-henry/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: julie-henry
+is_owner: false
+name:
+  display: Julie Henry
+  given: Julie
+  family: Henry
+status:
+role: Postdoc
+affiliations:
+  - name: University of Namur
+links:
+  - icon: hero/globe-alt
+    url: https://www.d1g1factory.org/
+    label: Website
+  - icon: at-symbol
+    url: mailto:julie.henry@unamur.be
+    label: E-mail
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/julie-henry-d1g1factory/
+    label: LinkedIn
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0003-4354-9848
+    label: ORCID
+interests:
+  - Education
+  - Digital Literacy
+  - Diversity Equity and Inclusion
+user_groups:
+  - Postdocs

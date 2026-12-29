@@ -1,0 +1,40 @@
+# Author profile migrated from content/authors/lucas-berg/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: lucas-berg
+is_owner: false
+name:
+  display: Lucas Berg
+  given: Lucas
+  family: Berg
+status:
+role: PhD Student
+bio: Lucas Berg is pursuing a Ph.D. in computer science as a research assistant under the supervision
+  of Professors Wim Vanhoof and Xavier Devroey.
+affiliations:
+  - name: University of Namur
+links:
+  - icon: hero/globe-alt
+    url: https://www.lucasberg.be/
+    label: Website
+  - icon: at-symbol
+    url: mailto:lucas.berg@unamur.be
+    label: E-mail
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/lucas-berg-0032b3239/
+    label: LinkedIn
+  - icon: brands/github
+    url: https://github.com/BergLucas
+    label: GitHub
+  - icon: academicons/google-scholar
+    url: https://scholar.google.fr/citations?user=aU-bXesAAAAJ
+    label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0009-0008-8595-1986
+    label: ORCID
+interests:
+  - Search-Based Software Testing
+  - Static Analysis
+user_groups:
+  - PhD Students

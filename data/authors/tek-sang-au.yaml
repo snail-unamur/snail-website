@@ -1,0 +1,23 @@
+# Author profile migrated from content/authors/tek-sang-au/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: tek-sang-au
+is_owner: false
+name:
+  display: Tek-Sang Au
+  given: Tek-Sang
+  family: Au
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/tek-sang-au
+    label: LinkedIn
+interests:
+  - Crash Reproduction
+user_groups:
+  - Alumni
+graduation_year: 2022

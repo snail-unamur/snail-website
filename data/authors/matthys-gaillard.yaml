@@ -1,0 +1,20 @@
+# Author profile migrated from content/authors/matthys-gaillard/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: matthys-gaillard
+is_owner: false
+name:
+  display: Matthys Gaillard
+  given: Matthys
+  family: Gaillard
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Source Code
+  - Visualisation
+user_groups:
+  - Alumni
+graduation_year: 2024

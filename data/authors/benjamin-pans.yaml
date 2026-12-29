@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/benjamin-pans/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: benjamin-pans
+is_owner: false
+name:
+  display: Benjamin Pans
+  given: Benjamin
+  family: Pans
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/benjamin-pans-1708612ab/
+    label: LinkedIn
+interests:
+  - DevEx
+  - Debugging
+  - Code Review
+user_groups:
+  - MSc Students

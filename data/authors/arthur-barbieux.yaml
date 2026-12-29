@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/arthur-barbieux/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: arthur-barbieux
+is_owner: false
+name:
+  display: Arthur Barbieux
+  given: Arthur
+  family: Barbieux
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/arthur-barbieux-226450260/
+    label: LinkedIn
+interests:
+  - Security Testing
+  - Artificial Intelligence
+user_groups:
+  - Alumni
+graduation_year: 2025

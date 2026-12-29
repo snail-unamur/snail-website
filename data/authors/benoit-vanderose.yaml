@@ -1,0 +1,36 @@
+# Author profile migrated from content/authors/benoit-vanderose/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: benoit-vanderose
+is_owner: false
+name:
+  display: Benoît Vanderose
+  given: Benoît
+  family: Vanderose
+status:
+role: Professor of Software Engineering
+bio: My research goal is to make software quality observable and actionable in practice - to understand how the quality of code, process and people interact, and to give teams the means to measure it and act on it rather than guess. My main research interests include software quality assessment, agile and socio-technical development practices, developer experience, and digital literacy.
+affiliations:
+  - name: University of Namur
+    url: https://unamur.be
+links:
+  - icon: at-symbol
+    url: mailto:benoit.vanderose@unamur.be
+    label: E-mail
+  - icon: brands/x
+    url: https://twitter.com/bvdose
+    label: X
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=wrx_zAQAAAAJ
+    label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0001-9752-0085
+    label: ORCID
+interests:
+  - Software Quality
+  - Agile Software Development
+  - E-Government
+  - DevEx
+user_groups:
+  - Faculty

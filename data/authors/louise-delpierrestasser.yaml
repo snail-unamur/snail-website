@@ -1,0 +1,21 @@
+# Author profile migrated from content/authors/louise-delpierrestasser/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: louise-delpierrestasser
+is_owner: false
+name:
+  display: Louise Delpierre Stasser
+  given: Louise
+  family: Delpierre Stasser
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Artificial Intelligence
+  - Large Language Model
+  - DevEx
+user_groups:
+  - Alumni
+graduation_year: 2026

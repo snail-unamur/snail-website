@@ -1,0 +1,34 @@
+# Author profile migrated from content/authors/hugo-raskin/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: hugo-raskin
+is_owner: false
+name:
+  display: Hugo Raskin
+  given: Hugo
+  family: Raskin
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: hero/globe-alt
+    url: https://raskinhugo.com
+    label: Website
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/hugo-raskin-it/
+    label: LinkedIn
+  - icon: brands/github
+    url: http://github.com/hraskin/
+    label: GitHub
+  - icon: academicons/orcid
+    url: https://orcid.org/0009-0003-0349-4720
+    label: ORCID
+interests:
+  - Code Review
+  - Software Quality
+  - Cognitive Bias
+  - Socio-Technical Factors
+user_groups:
+  - MSc Students

@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/pierre-luycx/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: pierre-luycx
+is_owner: false
+name:
+  display: Pierre Luycx
+  given: Pierre
+  family: Luycx
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/pierre-luycx-44891a224/
+    label: LinkedIn
+interests:
+  - Mutation Testing
+  - Education
+user_groups:
+  - Alumni
+graduation_year: 2022

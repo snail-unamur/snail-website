@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/alix-decrop/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: alix-decrop
+is_owner: false
+name:
+  display: Alix Decrop
+  given: Alix
+  family: Decrop
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/alix-decrop/
+    label: LinkedIn
+interests:
+  - Cybersecurity
+  - Software Testing
+user_groups:
+  - Alumni
+graduation_year: 2023

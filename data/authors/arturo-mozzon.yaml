@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/arturo-mozzon/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: arturo-mozzon
+is_owner: false
+name:
+  display: Arturo Mozzon
+  given: Arturo
+  family: Mozzon
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/arturo-mozzon/
+    label: LinkedIn
+interests:
+  - DevEx
+  - Code Review
+user_groups:
+  - Alumni
+graduation_year: 2026

@@ -1,0 +1,20 @@
+# Author profile migrated from content/authors/gabriel-benoit/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: gabriel-benoit
+is_owner: false
+name:
+  display: Gabriel Benoit
+  given: Gabriel
+  family: Benoit
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Fuzzing
+  - Javascript
+user_groups:
+  - Alumni
+graduation_year: 2024

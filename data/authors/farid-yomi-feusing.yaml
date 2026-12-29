@@ -1,0 +1,20 @@
+# Author profile migrated from content/authors/farid-yomi-feusing/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: farid-yomi-feusing
+is_owner: false
+name:
+  display: Farid Yomi Feusing
+  given: Farid Yomi
+  family: Feusing
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - Open Data
+  - Visualisation
+user_groups:
+  - Alumni
+graduation_year: 2024

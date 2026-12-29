@@ -1,0 +1,40 @@
+# Author profile migrated from content/authors/gerry-longfils/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: gerry-longfils
+is_owner: false
+name:
+  display: Gerry Longfils
+  given: Gerry
+  family: Longfils
+status:
+role: PhD Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: hero/globe-alt
+    url: https://researchportal.unamur.be/en/persons/glongfil
+    label: Website
+  - icon: at-symbol
+    url: mailto:gerry.longfils@unamur.be
+    label: E-mail
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/gerry-longfils-41578021a/
+    label: LinkedIn
+  - icon: brands/github
+    url: https://github.com/djedje-cyber
+    label: GitHub
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=RI79EZ8AAAAJ&hl=fr&oi=ao
+    label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0009-0005-3286-0720
+    label: ORCID
+interests:
+  - Virtual Reality
+  - Model-Based Testing
+  - Test Case Generation
+user_groups:
+  - PhD Students
+graduation_year: 2025

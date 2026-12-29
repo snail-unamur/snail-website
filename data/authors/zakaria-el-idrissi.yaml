@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/zakaria-el-idrissi/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: zakaria-el-idrissi
+is_owner: false
+name:
+  display: Zakaria El Idrissi
+  given: Zakaria 
+  family: El Idrissi
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/zelidriss
+    label: LinkedIn
+interests:
+  - Software Product Lines
+  - Variability Mining
+user_groups:
+  - Alumni
+graduation_year: 2022

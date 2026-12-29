@@ -1,0 +1,26 @@
+# Author profile migrated from content/authors/boris-cherry/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: boris-cherry
+is_owner: false
+name:
+  display: Boris Cherry
+  given: Boris
+  family: Cherry
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: hero/globe-alt
+    url: https://researchportal.unamur.be/en/persons/boris-cherry
+    label: Website
+  - icon: brands/x
+    url: https://twitter.com/cherry_boris
+    label: X
+interests:
+  - Crash Reproduction
+user_groups:
+  - Alumni
+graduation_year: 2020

@@ -1,0 +1,36 @@
+# Author profile migrated from content/authors/sara-erasolasso/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: sara-erasolasso
+is_owner: false
+name:
+  display: Sara Eraso Lasso
+  given: Sara 
+  family: Eraso Lasso
+status:
+role: PhD Student
+affiliations:
+  - name: University of Namur and University of Luxembourg
+links:
+  - icon: hero/globe-alt
+    url: https://researchportal.unamur.be/fr/persons/smerasol
+    label: Website
+  - icon: at-symbol
+    url: mailto:sara-maria.erasolasso@unamur.be
+    label: E-mail
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/sara-eraso-lasso/
+    label: LinkedIn
+  - icon: brands/github
+    url: https://github.com/sara505
+    label: GitHub
+  - icon: academicons/orcid
+    url: https://orcid.org/0009-0002-7637-3869
+    label: ORCID
+interests:
+  - Software Testing
+  - Cyber-Physical Systems
+  - Software Product Lines
+user_groups:
+  - PhD Students

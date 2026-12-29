@@ -1,26 +1,12 @@
 # Configuration of Hugo
-# Guide: https://wowchemy.com/docs/getting-started/
+# Guide: https://docs.hugoblox.com/tutorial/
 # Hugo Documentation: https://gohugo.io/getting-started/configuration/#all-configuration-settings
 # This file is formatted using YAML syntax - learn more at https://learnxinyminutes.com/docs/yaml/
 
-title: SNAIL team # Website name
-baseurl: '' # Website URL
-copyright: '© {year} SNAIL team' # Footer text, e.g. '© {year} Me'
-
-############################
-## PAGE OPTIONS
-############################
-
-cascade:
-  # Docs folder options
-  - _target:
-      path: /course/**
-    show_breadcrumb: true
-  # Blog post folder options
-  - _target:
-      path: /post/**
-    show_related: true
-
+# Website name (set in params.yaml under hugoblox.branding.name)
+title: 'SNAIL team'
+# Website URL
+baseURL: 'https://snail.info.unamur.be/'
 
 ############################
 ## LANGUAGE
@@ -32,21 +18,21 @@ defaultContentLanguageInSubdir: false
 removePathAccents: true
 
 ############################
-## MODULES
+## PAGE OPTIONS
 ############################
 
-module:
-  imports:
-    - path: github.com/wowchemy/wowchemy-hugo-modules/wowchemy-cms
-    - path: github.com/wowchemy/wowchemy-hugo-modules/wowchemy
-  hugoVersion:
-    min: '0.84.1'
-    extended: true
+# cascade:
+#   - target:
+#       path: /slides/**
+#       kind: page
+#     outputs: [HTML, present]
 
 ############################
 ## ADVANCED
 ############################
 
+build:
+  writeStats: true
 enableGitInfo: false
 summaryLength: 30
 pagination:
@@ -54,62 +40,34 @@ pagination:
 enableEmoji: true
 enableRobotsTXT: true
 footnotereturnlinkcontents: <sup>^</sup>
-ignoreFiles: [\.ipynb$, .ipynb_checkpoints$, \.Rmd$, \.Rmarkdown$, _cache$]
-permalinks:
-  authors: '/author/:slug/'
-  tags: '/tag/:slug/'
-  categories: '/category/:slug/'
-  publication_types: '/publication-type/:slug/'
+ignoreFiles: [".ipynb_checkpoints$", "\\.Rmd$", "\\.Rmarkdown$", "_cache$"]
 disableAliases: true
 outputs:
-  home: [HTML, RSS, JSON, WebAppManifest, headers, redirects]
+  home: [HTML, RSS, headers, redirects, backlinks]
   section: [HTML, RSS]
-markup:
-  defaultMarkdownHandler: goldmark
-  goldmark:
-    renderer:
-      unsafe: true
-  highlight:
-    codeFences: false
-  tableOfContents:
-    startLevel: 2
-    endLevel: 3
 imaging:
   resampleFilter: Lanczos
-  quality: 75
+  quality: 90
   anchor: Smart
+  hint: picture
 timeout: "60s"
 taxonomies:
-  tag: tags
-  category: categories
-  publication_type: publication_types
   author: authors
-related:
-  threshold: 80
-  includeNewer: true
-  toLower: true
-  indices:
-    - name: tags
-      weight: 100
-    - name: categories
-      weight: 70
+  tag: tags
+  publication_type: publication_types
+markup:
+  _merge: deep
+  highlight:
+    lineNos: false
 security:
   _merge: deep
+  exec:
+    allow:
+      - '^(dart-)?sass$'
+      - '^go$'
+      - '^git$'
+      - '^node$'
+      - '^postcss$'
+      - '^tailwindcss$'
 sitemap:
   _merge: deep
-privacy:
-  disqus:
-    disable: true
-  googleAnalytics:
-    disable: true
-    respectDoNotTrack: true
-  instagram:
-    disable: true
-    simple: true
-  vimeo:
-    disable: true
-    enableDNT: true
-    simple: true
-  youtube:
-    disable: false
-    privacyEnhanced: true

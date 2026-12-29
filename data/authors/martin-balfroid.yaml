@@ -1,0 +1,41 @@
+# Author profile migrated from content/authors/martin-balfroid/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: martin-balfroid
+is_owner: false
+name:
+  display: Martin Balfroid
+  given: Martin
+  family: Balfroid
+status:
+role: PhD Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: hero/globe-alt
+    url: https://researchportal.unamur.be/fr/persons/martin-balfroid
+    label: Website
+  - icon: at-symbol
+    url: mailto:martin.balfroid@unamur.be
+    label: E-mail
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/balfroid-martin-2159b7157
+    label: LinkedIn
+  - icon: brands/github
+    url: https://github.com/balfroim
+    label: GitHub
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=12vnWMoAAAAJ&hl=fr&oi=ao
+    label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0002-1318-1184
+    label: ORCID
+interests:
+  - Large Language Models
+  - Code Summarization
+  - Developer Onboarding
+  - Artificial Intelligence
+user_groups:
+  - PhD Students
+graduation_year: 2027

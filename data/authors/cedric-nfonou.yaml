@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/cedric-nfonou/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: cedric-nfonou
+is_owner: false
+name:
+  display: Cédric Nfonou
+  given: Cédric
+  family: Nfonou
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/cedric-nfonou-b034782ba/
+    label: LinkedIn
+interests:
+  - Development Framework
+  - Web Development
+user_groups:
+  - Alumni
+graduation_year: 2025

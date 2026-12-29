@@ -1,0 +1,21 @@
+# Author profile migrated from content/authors/simon-dourte/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: simon-dourte
+is_owner: false
+name:
+  display: Simon Dourte
+  given: Simon
+  family: Dourte
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+interests:
+  - DevEx
+  - Debugging
+  - Code Review
+user_groups:
+  - Alumni
+graduation_year: 2025

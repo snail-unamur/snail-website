@@ -1,0 +1,35 @@
+# Author profile migrated from content/authors/antoine-sacre/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: antoine-sacre
+is_owner: false
+name:
+  display: Antoine Sacré
+  given: Antoine
+  family: Sacré
+status:
+role: PhD Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: hero/globe-alt
+    url: https://researchportal.unamur.be/fr/persons/sacrea
+    label: Website
+  - icon: at-symbol
+    url: mailto:antoine.sacre@unamur.be
+    label: E-mail
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/antoine-sacré/
+    label: LinkedIn
+  - icon: academicons/google-scholar
+    url: https://scholar.google.com/citations?user=gx2G82wAAAAJ&hl=fr&oi=ao
+    label: Google Scholar
+  - icon: academicons/orcid
+    url: https://orcid.org/0000-0001-9433-6346
+    label: ORCID
+interests:
+  - Regulatory Compliance
+  - Information System
+user_groups:
+  - PhD Students

@@ -1,0 +1,21 @@
+# Author profile migrated from content/authors/dawson-schuk/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: dawson-schuk
+is_owner: false
+name:
+  display: Dawson Schuk
+  given: Dawson
+  family: Schuk
+status:
+role: Intern
+affiliations:
+  - name: Hénallux
+    url: https://www.henallux.be
+interests:
+  - Cybersecurity
+  - Fuzzing
+user_groups:
+  - Alumni
+graduation_year: 2026

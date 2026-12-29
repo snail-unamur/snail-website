@@ -1,0 +1,23 @@
+# Author profile migrated from content/authors/samuel-van-de-put/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: samuel-van-de-put
+is_owner: false
+name:
+  display: Samuel Van De Put
+  given: Samuel
+  family: Van De Put
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/samuel-van-de-put-014559108/
+    label: LinkedIn
+interests:
+  - Mutation Testing
+user_groups:
+  - Alumni
+graduation_year: 2022

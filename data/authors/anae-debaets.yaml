@@ -1,0 +1,24 @@
+# Author profile migrated from content/authors/anae-debaets/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: anae-debaets
+is_owner: false
+name:
+  display: Anaé De Baets
+  given: Anaé
+  family: De Baets
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/anaé-de-baets-7278ab27a
+    label: LinkedIn
+interests:
+  - Fuzzing
+  - DevEx
+user_groups:
+  - Alumni
+graduation_year: 2025

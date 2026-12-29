@@ -1,0 +1,22 @@
+# Author profile migrated from content/authors/paterne-chokki/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: paterne-chokki
+is_owner: false
+name:
+  display: Abiola Paterne Chokki
+  given: Abiola Paterne
+  family: Chokki
+status:
+role: PhD Student
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/paternechokki/
+    label: LinkedIn
+interests:
+  - Open Data
+  - Visualization
+user_groups:
+  - Alumni
+graduation_year: 2023

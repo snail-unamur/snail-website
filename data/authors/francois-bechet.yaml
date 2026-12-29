@@ -1,0 +1,25 @@
+# Author profile migrated from content/authors/francois-bechet/_index.md
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: francois-bechet
+is_owner: false
+name:
+  display: François Bechet
+  given: François
+  family: Bechet
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/fran%C3%A7ois-bechet-b66034372/
+    label: LinkedIn
+interests:
+  - Sustainability
+  - Energy Consumption
+  - Green Coding
+user_groups:
+  - Alumni
+graduation_year: 2025

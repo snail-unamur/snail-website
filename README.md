@@ -186,7 +186,7 @@ publication_types: ['paper-conference']
 # publication_types: ['chapter']
 
 # Publication metadata — structured fields used by citation styles and BibTeX export.
-publication: ""*2026 IEEE/ACM International Conference on Software Engineering*""
+publication: "*2026 IEEE/ACM International Conference on Software Engineering*"
 
 hugoblox:
   ids:

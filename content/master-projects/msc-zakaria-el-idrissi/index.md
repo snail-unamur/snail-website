@@ -9,7 +9,7 @@ tags:
   - Msc Thesis
   - Finished
   - Software Product Lines
-  - Variability Mining
+  - Variability
 categories: []
 date: 2021-09-15
 

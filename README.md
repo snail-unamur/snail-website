@@ -262,7 +262,7 @@ image:
   preview_only: false
 
 # Summary
-summary: "Brief summary"
+# summary: "Brief summary"
 
 reading_time: true
 featured: false

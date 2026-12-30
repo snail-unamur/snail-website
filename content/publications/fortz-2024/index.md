@@ -8,7 +8,7 @@ authors:
 - xavier-devroey
 - Gilles Perrouin
 tags:
-- Variability Mining
+- Variability
 - Machine Learning
 - Artificial Intelligence
 categories: []

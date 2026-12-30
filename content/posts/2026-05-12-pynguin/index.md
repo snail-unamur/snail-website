@@ -11,8 +11,8 @@ tags:
   - Software Testing
   - Search-Based Software Testing
 categories: []
-date: 2026-05-12T00:00:00+02:00
-lastmod: 2026-05-12T00:00:00+02:00
+date: 2026-05-18
+lastmod: 2026-05-18
 featured: false
 draft: false
 

@@ -11,7 +11,7 @@ authors:
 tags:
     - Machine Learning
     - Software Product Lines
-    - Variability Mining
+    - Variability
     - Artificial Intelligence
 categories: []
 date: 2024-03-08

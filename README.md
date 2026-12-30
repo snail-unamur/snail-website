@@ -187,7 +187,6 @@ publication_types: ['paper-conference']
 
 # Publication metadata — structured fields used by citation styles and BibTeX export.
 publication: ""*2026 IEEE/ACM International Conference on Software Engineering*""
-  short_name: "ICSE"
 
 hugoblox:
   ids:

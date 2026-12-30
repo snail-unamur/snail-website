@@ -1,0 +1,23 @@
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: mallory-bouchard
+is_owner: false
+name:
+  display: Mallory Bouchard
+  given: Mallory
+  family: Bouchard
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/mallorybouchard/
+    label: LinkedIn
+interests:
+  - Software Quality
+  - Static Analysis
+  - Cyber-Physical System
+user_groups:
+  - MSc Students

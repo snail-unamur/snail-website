@@ -1,0 +1,23 @@
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: louis-cavrenne
+is_owner: false
+name:
+  display: Louis Cavrenne
+  given: Louis
+  family: Cavrenne
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/louis-cavrenne-a40101223/
+    label: LinkedIn
+interests:
+  - Energy Consumption
+  - DevEx
+  - Software Quality
+user_groups:
+  - MSc Students

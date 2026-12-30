@@ -1,0 +1,23 @@
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: ilias-boutchichi
+is_owner: false
+name:
+  display: Ilias Boutchichi
+  given: Ilias
+  family: Boutchichi
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/ilias-boutchichi/
+    label: LinkedIn
+interests:
+  - Software Testing
+  - Education
+  - DevEx
+user_groups:
+  - MSc Students

@@ -1,0 +1,24 @@
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: gianni-wetzels
+is_owner: false
+name:
+  display: Gianni Wetzels
+  given: Gianni
+  family: Wetzels
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/gianni-wetzels/
+    label: LinkedIn
+interests:
+  - Web Development
+  - Vibe Coding
+  - Artificial Intelligence
+  - Software Quality
+user_groups:
+  - MSc Students

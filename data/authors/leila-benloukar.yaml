@@ -1,0 +1,24 @@
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: leila-benloukar
+is_owner: false
+name:
+  display: Leïla Ben Loukar
+  given: Leïla
+  family: Ben Loukar
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/leila-ben-loukar-115b2b173/
+    label: LinkedIn
+interests:
+  - Software Testing
+  - Search-Based Software Testing
+  - Large Language Model
+  - Artificial Intelligence
+user_groups:
+  - MSc Students

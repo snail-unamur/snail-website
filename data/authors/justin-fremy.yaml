@@ -1,0 +1,23 @@
+# Schema: hugoblox/author/v1
+---
+schema: hugoblox/author/v1
+slug: justin-fremy
+is_owner: false
+name:
+  display: Justin Frémy
+  given: Justin
+  family: Frémy
+status:
+role: Msc Student
+affiliations:
+  - name: University of Namur
+links:
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/fremyjustin/
+    label: LinkedIn
+interests:
+  - Vibe Coding
+  - DevEx
+  - Software Quality
+user_groups:
+  - MSc Students

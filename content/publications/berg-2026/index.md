@@ -5,7 +5,7 @@ authors:
     - Lukas Krodinger
     - Stephan Lukasczyk
     - Annibale Panichella
-    - Gordon Fraser†
+    - Gordon Fraser
     - Wim Vanhoof
     - xavier-devroey
 date: 2026-05-19
